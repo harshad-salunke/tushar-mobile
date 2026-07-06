@@ -1,0 +1,122 @@
+@media (max-width: 1040px) {
+  .grid--4,
+  .stats,
+  .footer__inner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero__inner,
+  .split,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__visual {
+    min-height: 500px;
+  }
+
+  .phone--one {
+    left: 18%;
+    right: auto;
+  }
+}
+
+@media (max-width: 860px) {
+  .menu-toggle {
+    display: grid;
+  }
+
+  .nav__links {
+    position: fixed;
+    top: 112px;
+    left: 16px;
+    right: 16px;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    box-shadow: var(--shadow);
+  }
+
+  .nav__links.open {
+    display: flex;
+  }
+
+  .nav__actions .btn {
+    display: none;
+  }
+
+  .top-banner__inner,
+  .section__head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 64px 0;
+  }
+
+  .grid--4,
+  .grid--3,
+  .stats,
+  .footer__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__inner {
+    padding-top: 48px;
+  }
+
+  .hero__visual {
+    min-height: 390px;
+  }
+
+  .phone {
+    width: 170px;
+    height: 340px;
+    border-radius: 26px;
+  }
+
+  .phone--one {
+    left: 4px;
+    top: 30px;
+  }
+
+  .phone--two {
+    right: 4px;
+    top: 80px;
+  }
+
+  .deal-chip {
+    left: 0;
+    bottom: 20px;
+  }
+
+  .hero__actions,
+  .newsletter form {
+    display: grid;
+  }
+
+  .btn,
+  .input,
+  .select {
+    width: 100%;
+  }
+
+  .page-hero__inner {
+    padding: 76px 0;
+  }
+}
